@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="hi" data-lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>राजस्थान श्रम विभाग | Rajasthan Labour Department</title>
+  <meta name="description" content="राजस्थान श्रम विभाग का आधिकारिक पोर्टल — श्रमिक पंजीकरण, योजनाएं, लाइसेंस, और सेवाएं।" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link"><span class="hi-only">मुख्य सामग्री पर जाएं</span><span class="en-only">Skip to Main Content</span></a>
+
+  <!-- ===== Utility / Accessibility bar ===== -->
+  <div class="utility-bar">
+    <div class="container">
+      <div class="utility-left">
+        <a href="https://www.india.gov.in/" target="_blank" rel="noopener"><span class="hi-only">भारत सरकार</span><span class="en-only">Government of India</span></a>
+        <a href="https://rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">राजस्थान सरकार</span><span class="en-only">Govt. of Rajasthan</span></a>
+        <a href="https://labour.rajasthan.gov.in/RTI.aspx" target="_blank" rel="noopener">RTI</a>
+        <a href="https://labour.rajasthan.gov.in/ContactUs.aspx" target="_blank" rel="noopener"><span class="hi-only">हमसे संपर्क करें</span><span class="en-only">Contact Us</span></a>
+      </div>
+      <div class="utility-right">
+        <div class="a11y-group" role="group" aria-label="Accessibility options / सुगम्यता विकल्प">
+          <span aria-hidden="true" class="hi-only">सुगम्यता:</span><span aria-hidden="true" class="en-only">Accessibility:</span>
+          <button class="a11y-btn" id="font-dec" aria-label="Decrease text size / अक्षर छोटा करें">A−</button>
+          <button class="a11y-btn" id="font-reset" aria-label="Reset text size / अक्षर आकार रीसेट करें">A</button>
+          <button class="a11y-btn" id="font-inc" aria-label="Increase text size / अक्षर बड़ा करें">A+</button>
+          <button class="a11y-btn" id="contrast-toggle" aria-pressed="false" aria-label="Toggle high contrast / उच्च कंट्रास्ट">◐</button>
+          <button class="a11y-btn" id="dyslexia-toggle" aria-pressed="false" aria-label="Dyslexia-friendly font / सुगम पठन फ़ॉन्ट">Dx</button>
+          <button class="a11y-btn" id="links-toggle" aria-pressed="false" aria-label="Highlight links / लिंक हाइलाइट करें">🔗</button>
+        </div>
+        <div class="lang-toggle" role="group" aria-label="Select language / भाषा चुनें">
+          <button id="lang-hi" class="active" aria-pressed="true" lang="hi">हिंदी</button>
+          <button id="lang-en" aria-pressed="false" lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="emblem" aria-hidden="true">रा</div>
+      <div class="brand-text">
+        <h1><span class="hi-only">राजस्थान श्रम विभाग</span><span class="en-only">Rajasthan Labour Department</span></h1>
+        <p><span class="hi-only">श्रम, रोजगार एवं कौशल विभाग, राजस्थान सरकार</span><span class="en-only">Department of Labour, Employment & Skills, Govt. of Rajasthan</span></p>
+      </div>
+      <div class="header-spacer"></div>
+      <a href="#login" class="header-cta">🔐 <span class="label"><span class="hi-only">लॉगिन / पंजीकरण</span><span class="en-only">Login / Register</span></span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu / मेन्यू खोलें" aria-expanded="false" aria-controls="main-nav">☰</button>
+    </div>
+  </header>
+
+  <!-- ===== Nav with mega-menus (5.2) ===== -->
+  <nav class="main-nav" id="main-nav" aria-label="Primary">
+    <div class="container">
+      <ul>
+        <li><a href="#main" class="active" aria-current="page">🏠 <span class="hi-only">होम</span><span class="en-only">Home</span></a></li>
+        <li>
+          <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">हमारे बारे में</span><span class="en-only">About Us</span> <span class="caret">▾</span></a>
+          <div class="mega">
+            <a href="https://labour.rajasthan.gov.in/Profile.aspx" target="_blank" rel="noopener"><span class="ic">📋</span><span class="hi-only">प्रोफ़ाइल</span><span class="en-only">Profile</span></a>
+            <a href="https://labour.rajasthan.gov.in/Profile.aspx" target="_blank" rel="noopener"><span class="ic">🎯</span><span class="hi-only">लक्ष्य / दृष्टि कथन</span><span class="en-only">Mission / Vision Statement</span></a>
+            <a href="https://labour.rajasthan.gov.in/Profile.aspx" target="_blank" rel="noopener"><span class="ic">🏛️</span><span class="hi-only">संगठन संरचना</span><span class="en-only">Organization Structure</span></a>
+            <a href="https://labour.rajasthan.gov.in/ContactUs.aspx" target="_blank" rel="noopener"><span class="ic">📞</span><span class="hi-only">टेलीफोन निर्देशिका</span><span class="en-only">Telephone Directory</span></a>
+          </div>
+        </li>
+        <li><a href="https://labour.rajasthan.gov.in/ActsAndRules.aspx" target="_blank" rel="noopener"><span class="hi-only">अधिनियम व नियम</span><span class="en-only">Acts & Rules</span></a></li>
+        <li>
+          <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">BOCW बोर्ड</span><span class="en-only">BOCW Board</span> <span class="caret">▾</span></a>
+          <div class="mega">
+            <a href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener"><span class="ic">📝</span><span class="hi-only">BOCW अधिनियम के तहत पंजीकरण</span><span class="en-only">Register under BOCW Act</span></a>
+            <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="ic">🎁</span><span class="hi-only">योजनाएं</span><span class="en-only">Schemes</span></a>
+            <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="ic">🗺️</span><span class="hi-only">जिलेवार योजनाएं</span><span class="en-only">District-wise Schemes</span></a>
+            <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="ic">🪪</span><span class="hi-only">जिलेवार पंजीकरण</span><span class="en-only">District-wise Registration</span></a>
+            <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="ic">📊</span><span class="hi-only">BOCW लंबित रिपोर्ट</span><span class="en-only">BOCW Pendency Report</span></a>
+            <a href="https://labour.rajasthan.gov.in/Circulars.aspx" target="_blank" rel="noopener"><span class="ic">📰</span><span class="hi-only">परिपत्र व अधिसूचनाएं</span><span class="en-only">Circulars & Notifications</span></a>
+          </div>
+        </li>
+        <li>
+          <a href="https://labour.rajasthan.gov.in/Circulars.aspx" target="_blank" rel="noopener"><span class="hi-only">परिपत्र व आदेश</span><span class="en-only">Circulars & Orders</span> <span class="caret">▾</span></a>
+          <div class="mega">
+            <a href="https://labour.rajasthan.gov.in/Circulars.aspx" target="_blank" rel="noopener"><span class="ic">📰</span><span class="hi-only">परिपत्र</span><span class="en-only">Circulars</span></a>
+            <a href="https://labour.rajasthan.gov.in/Notification.aspx" target="_blank" rel="noopener"><span class="ic">📢</span><span class="hi-only">अधिसूचनाएं</span><span class="en-only">Notifications</span></a>
+            <a href="https://labour.rajasthan.gov.in/OfficeOrder.aspx" target="_blank" rel="noopener"><span class="ic">📄</span><span class="hi-only">बैठक कार्यवृत्त (MoMs)</span><span class="en-only">Minutes of Meetings</span></a>
+            <a href="https://labour.rajasthan.gov.in/OfficeOrder.aspx" target="_blank" rel="noopener"><span class="ic">🗂️</span><span class="hi-only">कार्यालय आदेश</span><span class="en-only">Office Order</span></a>
+          </div>
+        </li>
+        <li>
+          <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">डाउनलोड</span><span class="en-only">Downloads</span> <span class="caret">▾</span></a>
+          <div class="mega">
+            <a href="https://labour.rajasthan.gov.in/DownloadForms.aspx" target="_blank" rel="noopener"><span class="ic">📘</span><span class="hi-only">यूज़र मैनुअल</span><span class="en-only">User Manuals</span></a>
+            <a href="https://labour.rajasthan.gov.in/DownloadForms.aspx" target="_blank" rel="noopener"><span class="ic">📝</span><span class="hi-only">फॉर्म डाउनलोड</span><span class="en-only">Download Forms</span></a>
+            <a href="https://labour.rajasthan.gov.in/DownloadForms.aspx" target="_blank" rel="noopener"><span class="ic">📑</span><span class="hi-only">निरीक्षण नोट डाउनलोड</span><span class="en-only">Inspection Note</span></a>
+            <a href="https://labour.rajasthan.gov.in/DownloadForms.aspx" target="_blank" rel="noopener"><span class="ic">🪪</span><span class="hi-only">लाभार्थी पंजीकरण फॉर्म</span><span class="en-only">Beneficiary Registration Form</span></a>
+            <a href="https://labour.rajasthan.gov.in/DownloadForms.aspx" target="_blank" rel="noopener"><span class="ic">📗</span><span class="hi-only">BFMS यूज़र गाइड</span><span class="en-only">BFMS User Guide</span></a>
+          </div>
+        </li>
+        <li>
+          <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">मीडिया ज़ोन</span><span class="en-only">Media Zone</span> <span class="caret">▾</span></a>
+          <div class="mega">
+            <a href="https://labour.rajasthan.gov.in/ShowMediaZone.aspx?MediaType=dAeN5lt25j8=" target="_blank" rel="noopener"><span class="ic">🖼️</span><span class="hi-only">फोटो गैलरी</span><span class="en-only">Photo Gallery</span></a>
+            <a href="https://labour.rajasthan.gov.in/DisplayNews.aspx" target="_blank" rel="noopener"><span class="ic">📅</span><span class="hi-only">समाचार व कार्यक्रम</span><span class="en-only">News & Events</span></a>
+            <a href="https://labour.rajasthan.gov.in/DisplayNews.aspx" target="_blank" rel="noopener"><span class="ic">🗞️</span><span class="hi-only">प्रेस समाचार व प्रकाशन</span><span class="en-only">Press News & Publication</span></a>
+          </div>
+        </li>
+        <li>
+          <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">दस्तावेज़ व रिपोर्ट</span><span class="en-only">Document & Report</span> <span class="caret">▾</span></a>
+          <div class="mega">
+            <a href="https://labour.rajasthan.gov.in/Dispute.aspx" target="_blank" rel="noopener"><span class="ic">📊</span><span class="hi-only">श्रम सांख्यिकी</span><span class="en-only">Labour Statistics</span></a>
+            <a href="https://labour.rajasthan.gov.in/AnnualProgressReport.aspx" target="_blank" rel="noopener"><span class="ic">📈</span><span class="hi-only">वार्षिक प्रगति रिपोर्ट</span><span class="en-only">Annual Progress Report</span></a>
+            <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="ic">🧾</span><span class="hi-only">पंजीकृत ट्रेड यूनियन सूची</span><span class="en-only">List of Registered Trade Unions</span></a>
+          </div>
+        </li>
+        <li><a href="https://labour.rajasthan.gov.in/ContactUs.aspx" target="_blank" rel="noopener"><span class="hi-only">संपर्क करें</span><span class="en-only">Contact Us</span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== Leadership strip ===== -->
+  <div class="leaders" aria-label="Leadership">
+    <div class="container">
+      <div class="leader">
+        <div class="av">BS</div>
+        <div><div class="nm"><span class="hi-only">श्री भजनलाल शर्मा</span><span class="en-only">Shri Bhajanlal Sharma</span></div><div class="ds"><span class="hi-only">माननीय मुख्यमंत्री, राजस्थान</span><span class="en-only">Hon'ble Chief Minister, Rajasthan</span></div></div>
+      </div>
+      <div class="leader">
+        <div class="av">PP</div>
+        <div><div class="nm"><span class="hi-only">श्रीमती पूजा कुमारी पार्थ</span><span class="en-only">Smt. Pooja Kumari Parth</span></div><div class="ds"><span class="hi-only">श्रम आयुक्त</span><span class="en-only">Labour Commissioner</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ===== Zone 1: Hero carousel ===== -->
+    <section class="hero" aria-label="Highlights">
+      <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1600&q=70')">
+        <div class="hero-content">
+          <span class="kicker"><span class="hi-only">डिजिटल राजस्थान पहल</span><span class="en-only">Digital Rajasthan Initiative</span></span>
+          <h2><span class="hi-only">राजस्थान श्रमिक का सहारा</span><span class="en-only">Rajasthan Shramik ka Sahara</span></h2>
+          <p><span class="hi-only">ऑनलाइन पंजीकरण करें — आज ही अपना श्रमिक कार्ड पाएं और योजनाओं का लाभ उठाएं।</span><span class="en-only">Register online — get your Labour Card today and access welfare schemes.</span></p>
+          <div class="hero-actions">
+            <a href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener" class="btn btn-primary">📝 <span class="hi-only">अभी पंजीकरण करें</span><span class="en-only">Register Now</span></a>
+            <a href="#track" class="btn btn-ghost">🔎 <span class="hi-only">स्थिति जांचें</span><span class="en-only">Check Status</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1600&q=70')">
+        <div class="hero-content">
+          <span class="kicker"><span class="hi-only">कल्याण योजनाएं</span><span class="en-only">Welfare Schemes</span></span>
+          <h2><span class="hi-only">हर श्रमिक के लिए सुरक्षा व सम्मान</span><span class="en-only">Security & Dignity for Every Worker</span></h2>
+          <p><span class="hi-only">छात्रवृत्ति, शुभशक्ति, पेंशन और स्वास्थ्य लाभ — सब एक ही पोर्टल पर।</span><span class="en-only">Scholarship, Shubhshakti, pension and health benefits — all on one portal.</span></p>
+          <div class="hero-actions">
+            <a href="#schemes" class="btn btn-primary">🎁 <span class="hi-only">योजनाएं देखें</span><span class="en-only">Explore Schemes</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=70')">
+        <div class="hero-content">
+          <span class="kicker"><span class="hi-only">नियोक्ताओं के लिए</span><span class="en-only">For Employers</span></span>
+          <h2><span class="hi-only">लाइसेंस व अनुपालन — अब आसान</span><span class="en-only">Licensing & Compliance — Made Simple</span></h2>
+          <p><span class="hi-only">कारखाना व दुकान लाइसेंस, रिटर्न फाइलिंग और शुल्क भुगतान एक जगह।</span><span class="en-only">Factory & shop licences, return filing and fee payment in one place.</span></p>
+          <div class="hero-actions">
+            <a href="http://rajfab.nic.in/" target="_blank" rel="noopener" class="btn btn-primary">🏭 <span class="hi-only">नियोक्ता सेवाएं</span><span class="en-only">Employer Services</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-dots" id="hero-dots"></div>
+    </section>
+
+    <!-- ===== Zone 2: Live stats band ===== -->
+    <section class="stats-band" aria-label="Live statistics">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card"><span class="ic">💳</span><div class="num" data-target="12475716" data-suffix="">0</div><div class="label"><span class="hi-only">LDMS पर ऑनलाइन लेनदेन</span><span class="en-only">Online Transactions (LDMS)</span></div></div>
+          <div class="stat-card"><span class="ic">₹</span><div class="num" data-target="1211418336" data-suffix="">0</div><div class="label"><span class="hi-only">कुल ऑनलाइन भुगतान (₹)</span><span class="en-only">Total Online Payment (₹)</span></div></div>
+          <div class="stat-card"><span class="ic">📥</span><div class="num" data-target="625941" data-suffix="">0</div><div class="label"><span class="hi-only">प्राप्त आवेदन</span><span class="en-only">Applications Received</span></div></div>
+          <div class="stat-card"><span class="ic">✅</span><div class="num" data-target="586811" data-suffix="">0</div><div class="label"><span class="hi-only">निस्तारित आवेदन</span><span class="en-only">Applications Disposed</span></div></div>
+          <div class="stat-card"><span class="ic">🔍</span><div class="num" data-target="5208" data-suffix="">0</div><div class="label"><span class="hi-only">निरीक्षण किए गए</span><span class="en-only">Inspections Conducted</span></div></div>
+          <div class="stat-card"><span class="ic">👁️</span><div class="num" data-target="80548792" data-suffix="">0</div><div class="label"><span class="hi-only">वेबसाइट विज़िटर</span><span class="en-only">Website Visitors</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Zone 3: Quick Services ===== -->
+    <section class="section" id="track">
+      <div class="container">
+        <div class="section-head">
+          <h3><span class="hi-only">त्वरित सेवाएं</span><span class="en-only">Quick Services</span></h3>
+          <div class="bar"></div>
+          <p><span class="hi-only">सबसे अधिक उपयोग की जाने वाली सेवाएं — एक क्लिक में।</span><span class="en-only">The most-used services — just one click away.</span></p>
+        </div>
+        <div class="qs-grid">
+          <a class="qs-card" href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener"><span class="ic">📝</span><div class="t-hi hi-only">BOCW अधिनियम के तहत पंजीकरण</div><div class="t-hi en-only">Register under BOCW Act</div><div class="t-en hi-only">Register under BOCW Act</div><div class="t-en en-only">BOCW अधिनियम</div></a>
+          <a class="qs-card" href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener"><span class="ic">🔄</span><div class="t-hi hi-only">पंजीकरण / नवीनीकरण</div><div class="t-hi en-only">Registration / Renewal</div><div class="t-en hi-only">Online Dashboard</div><div class="t-en en-only">ऑनलाइन डैशबोर्ड</div></a>
+          <a class="qs-card" href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener"><span class="ic">✅</span><div class="t-hi hi-only">अनुपालन डैशबोर्ड</div><div class="t-hi en-only">Compliance Dashboard</div><div class="t-en hi-only">Compliance Dashboard</div><div class="t-en en-only">अनुपालन</div></a>
+          <a class="qs-card" href="http://emitra.rajasthan.gov.in/content/emitra/en/Kiosks/Kiosklocator.html" target="_blank" rel="noopener"><span class="ic">📍</span><div class="t-hi hi-only">eMitra कियोस्क खोजें</div><div class="t-hi en-only">eMitra Kiosk Locator</div><div class="t-en hi-only">eMitra Kiosk Locator</div><div class="t-en en-only">सेवा केंद्र</div></a>
+          <a class="qs-card" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="ic">🚌</span><div class="t-hi hi-only">प्रवासी श्रमिक प्लेटफ़ॉर्म</div><div class="t-hi en-only">Migrant Worker Platform</div><div class="t-en hi-only">Migrant Worker Platform</div><div class="t-en en-only">प्रवासी श्रमिक</div></a>
+          <a class="qs-card" href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener"><span class="ic">⚠️</span><div class="t-hi hi-only">खतरनाक श्रमिक पंजीकरण</div><div class="t-hi en-only">Hazardous Workers</div><div class="t-en hi-only">Hazardous Workers Registration</div><div class="t-en en-only">पंजीकरण</div></a>
+          <a class="qs-card" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="ic">📱</span><div class="t-hi hi-only">LDMS मोबाइल ऐप</div><div class="t-hi en-only">LDMS Mobile App</div><div class="t-en hi-only">Download App</div><div class="t-en en-only">डाउनलोड</div></a>
+          <a class="qs-card" href="https://labour.rajasthan.gov.in/FAQFiles.aspx" target="_blank" rel="noopener"><span class="ic">🎬</span><div class="t-hi hi-only">यूज़र गाइड व वीडियो</div><div class="t-hi en-only">User Guide & Videos</div><div class="t-en hi-only">Video Tutorials</div><div class="t-en en-only">ट्यूटोरियल</div></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Zone 4: Latest Updates + Login panel ===== -->
+    <section class="section alt" id="login">
+      <div class="container">
+        <div class="ticker" aria-label="Latest notices">
+          <div class="tag">📢 <span class="hi-only">ताज़ा</span><span class="en-only">Latest</span></div>
+          <div class="ticker-track">
+            <span class="hi-only">विभागीय परीक्षा 2026 — नवनियुक्त LDC के लिए दस्तावेज़ सत्यापन व जिला वरीयता।</span><span class="en-only">Departmental Exam 2026 — Document Verification & District Preference for newly recruited LDC.</span>
+            <span class="hi-only">न्यूनतम मजदूरी अधिसूचना, 2022 — अद्यतन दरें उपलब्ध।</span><span class="en-only">Minimum Wages Notification, 2022 — updated rates available.</span>
+            <span class="hi-only">श्रम विभाग राजस्थान — बाल श्रम S.O.P दिनांक 12/10/2021।</span><span class="en-only">Labour Department of Rajasthan — Child Labour S.O.P dated 12/10/2021.</span>
+          </div>
+        </div>
+        <div class="updates-wrap">
+          <div>
+            <div class="tabs" role="tablist" aria-label="Latest updates / ताज़ा अपडेट">
+              <button class="tab-btn active" data-tab="orders" role="tab" aria-selected="true" aria-controls="tab-orders" id="tabbtn-orders"><span class="hi-only">आदेश</span><span class="en-only">Orders</span></button>
+              <button class="tab-btn" data-tab="tenders" role="tab" aria-selected="false" aria-controls="tab-tenders" id="tabbtn-tenders"><span class="hi-only">अधिसूचनाएं</span><span class="en-only">Notifications</span></button>
+              <button class="tab-btn" data-tab="notices" role="tab" aria-selected="false" aria-controls="tab-notices" id="tabbtn-notices"><span class="hi-only">सूचनाएं</span><span class="en-only">Notices</span></button>
+              <button class="tab-btn" data-tab="holidays" role="tab" aria-selected="false" aria-controls="tab-holidays" id="tabbtn-holidays"><span class="hi-only">कर्मचारी कॉर्नर</span><span class="en-only">Employee Corner</span></button>
+            </div>
+            <div class="tab-panel active" id="tab-orders" role="tabpanel" aria-labelledby="tabbtn-orders">
+              <div class="doc-row"><span class="fic">📄</span><div class="dmeta"><div class="dt"><span class="hi-only">नवनियुक्त LDC हेतु दस्तावेज़ सत्यापन व जिला वरीयता</span><span class="en-only">Document Verification & District Preference for Newly Recruited LDC</span></div><div class="dd"><span class="hi-only">विभागीय परीक्षा 2026 · PDF</span><span class="en-only">Departmental Exam 2026 · PDF</span></div></div><a class="dl" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener">⬇ <span class="hi-only">डाउनलोड</span><span class="en-only">Download</span></a></div>
+              <div class="doc-row"><span class="fic">📄</span><div class="dmeta"><div class="dt"><span class="hi-only">श्रम निरीक्षक नियुक्ति आदेश 2024</span><span class="en-only">Appointment Order of Labour Inspectors 2024</span></div><div class="dd">2024 · PDF</div></div><a class="dl" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener">⬇ <span class="hi-only">डाउनलोड</span><span class="en-only">Download</span></a></div>
+              <div class="doc-row"><span class="fic">📄</span><div class="dmeta"><div class="dt"><span class="hi-only">बाल श्रम S.O.P — श्रम विभाग राजस्थान</span><span class="en-only">Child Labour S.O.P — Labour Department of Rajasthan</span></div><div class="dd">12/10/2021 · PDF</div></div><a class="dl" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener">⬇ <span class="hi-only">डाउनलोड</span><span class="en-only">Download</span></a></div>
+              <div class="doc-row"><span class="fic">📄</span><div class="dmeta"><div class="dt"><span class="hi-only">राष्ट्रीय लोक अदालत</span><span class="en-only">Rashtriya Lok Adalat</span></div><div class="dd">10.04.2021 · PDF</div></div><a class="dl" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener">⬇ <span class="hi-only">डाउनलोड</span><span class="en-only">Download</span></a></div>
+            </div>
+            <div class="tab-panel" id="tab-tenders" role="tabpanel" aria-labelledby="tabbtn-tenders">
+              <div class="doc-row"><span class="fic">📢</span><div class="dmeta"><div class="dt"><span class="hi-only">न्यूनतम मजदूरी अधिसूचना, 2022</span><span class="en-only">Minimum Wages Notification, 2022</span></div><div class="dd">2022 · PDF</div></div><a class="dl" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener">⬇ Download</a></div>
+              <div class="doc-row"><span class="fic">📢</span><div class="dmeta"><div class="dt"><span class="hi-only">वेतन संहिता नियम 2021</span><span class="en-only">Wages Code Rules 2021</span></div><div class="dd">2021 · PDF</div></div><a class="dl" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener">⬇ Download</a></div>
+            </div>
+            <div class="tab-panel" id="tab-notices" role="tabpanel" aria-labelledby="tabbtn-notices">
+              <div class="doc-row"><span class="fic">📌</span><div class="dmeta"><div class="dt"><span class="hi-only">विभागीय परीक्षा 2026</span><span class="en-only">Departmental Exam 2026</span></div><div class="dd">2026</div></div><a class="dl" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener">⬇ Download</a></div>
+              <div class="doc-row"><span class="fic">📌</span><div class="dmeta"><div class="dt"><span class="hi-only">BOCW अधिनियम के तहत पंजीकरण — सूचना</span><span class="en-only">Register under BOCW Act — Notice</span></div><div class="dd">2026</div></div><a class="dl" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener">⬇ Download</a></div>
+            </div>
+            <div class="tab-panel" id="tab-holidays" role="tabpanel" aria-labelledby="tabbtn-holidays">
+              <div class="doc-row"><span class="fic">📑</span><div class="dmeta"><div class="dt"><span class="hi-only">वरिष्ठता सूची (कर्मचारी कॉर्नर)</span><span class="en-only">Seniority List (Employee Corner)</span></div><div class="dd">PDF</div></div><a class="dl" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener">⬇ Download</a></div>
+              <div class="doc-row"><span class="fic">📑</span><div class="dmeta"><div class="dt"><span class="hi-only">स्थानांतरण / पदस्थापन / पदोन्नति आदेश</span><span class="en-only">Transfer / Posting / Promotion Order</span></div><div class="dd">PDF</div></div><a class="dl" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener">⬇ Download</a></div>
+            </div>
+          </div>
+          <aside class="side-panel">
+            <h4>🔐 <span class="hi-only">लॉगिन प्रवेश बिंदु</span><span class="en-only">Login Entry Points</span></h4>
+            <div class="login-list">
+              <a href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener"><span class="ic">🆔</span><div><div><span class="hi-only">जन आधार / SSO</span><span class="en-only">Jan Aadhaar / SSO</span></div><div class="sub"><span class="hi-only">नागरिक लॉगिन</span><span class="en-only">Citizen Login</span></div></div></a>
+              <a href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener"><span class="ic">🏢</span><div><div>LDMS / LabourSoft</div><div class="sub"><span class="hi-only">श्रमिक व नियोक्ता</span><span class="en-only">Worker & Employer</span></div></div></a>
+              <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="ic">🏭</span><div><div>RajFAB</div><div class="sub"><span class="hi-only">कारखाना व बॉयलर</span><span class="en-only">Factory & Boiler</span></div></div></a>
+              <a href="http://swcs.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="ic">🪟</span><div><div><span class="hi-only">सिंगल विंडो सिस्टम</span><span class="en-only">Single Window System</span></div><div class="sub">swcs.rajasthan.gov.in</div></div></a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Zone 5: Scheme highlights ===== -->
+    <section class="section" id="schemes">
+      <div class="container">
+        <div class="section-head">
+          <h3><span class="hi-only">प्रमुख योजनाएं</span><span class="en-only">Flagship Schemes</span></h3>
+          <div class="bar"></div>
+          <p><span class="hi-only">राजस्थान के श्रमिकों के लिए कल्याणकारी योजनाएं।</span><span class="en-only">Welfare schemes for the workers of Rajasthan.</span></p>
+        </div>
+        <div class="scheme-grid">
+          <div class="scheme-card"><div class="ic">👷</div><h4>BOCW</h4><p><span class="hi-only">भवन एवं अन्य निर्माण श्रमिक कल्याण — पंजीकरण व लाभ।</span><span class="en-only">Building & Other Construction Workers welfare — registration & benefits.</span></p><div class="scheme-actions"><a class="btn btn-primary btn-sm" href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener"><span class="hi-only">आवेदन करें</span><span class="en-only">Apply</span></a><a class="btn btn-outline btn-sm" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">अधिक जानें</span><span class="en-only">More Info</span></a></div></div>
+          <div class="scheme-card"><div class="ic">💍</div><h4><span class="hi-only">शुभशक्ति योजना</span><span class="en-only">Shubhshakti Yojana</span></h4><p><span class="hi-only">श्रमिकों की बेटियों के विवाह व शिक्षा हेतु ₹55,000 तक सहायता।</span><span class="en-only">Up to ₹55,000 support for daughters' marriage & education.</span></p><div class="scheme-actions"><a class="btn btn-primary btn-sm" href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener"><span class="hi-only">आवेदन करें</span><span class="en-only">Apply</span></a><a class="btn btn-outline btn-sm" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">अधिक जानें</span><span class="en-only">More Info</span></a></div></div>
+          <div class="scheme-card"><div class="ic">🎓</div><h4><span class="hi-only">छात्रवृत्ति योजना</span><span class="en-only">Scholarship Scheme</span></h4><p><span class="hi-only">श्रमिकों के बच्चों के लिए कक्षा 6 से उच्च शिक्षा तक छात्रवृत्ति।</span><span class="en-only">Scholarships for workers' children from Class 6 to higher education.</span></p><div class="scheme-actions"><a class="btn btn-primary btn-sm" href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener"><span class="hi-only">आवेदन करें</span><span class="en-only">Apply</span></a><a class="btn btn-outline btn-sm" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">अधिक जानें</span><span class="en-only">More Info</span></a></div></div>
+          <div class="scheme-card"><div class="ic">🛡️</div><h4><span class="hi-only">PMSYM योजना 2019</span><span class="en-only">PMSYM Scheme 2019</span></h4><p><span class="hi-only">असंगठित श्रमिकों के लिए प्रधानमंत्री श्रम योगी मानधन पेंशन योजना।</span><span class="en-only">Pradhan Mantri Shram Yogi Maandhan pension for unorganised workers.</span></p><div class="scheme-actions"><a class="btn btn-primary btn-sm" href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener"><span class="hi-only">आवेदन करें</span><span class="en-only">Apply</span></a><a class="btn btn-outline btn-sm" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">अधिक जानें</span><span class="en-only">More Info</span></a></div></div>
+          <div class="scheme-card"><div class="ic">🏥</div><h4><span class="hi-only">मुख्यमंत्री चिरंजीवी स्वास्थ्य बीमा</span><span class="en-only">Mukhyamantri Chiranjeevi Swasthya Bima</span></h4><p><span class="hi-only">श्रमिक परिवारों के लिए मुख्यमंत्री चिरंजीवी स्वास्थ्य बीमा योजना।</span><span class="en-only">Chiranjeevi health insurance scheme for worker families.</span></p><div class="scheme-actions"><a class="btn btn-primary btn-sm" href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener"><span class="hi-only">आवेदन करें</span><span class="en-only">Apply</span></a><a class="btn btn-outline btn-sm" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">अधिक जानें</span><span class="en-only">More Info</span></a></div></div>
+          <div class="scheme-card"><div class="ic">🧒</div><h4><span class="hi-only">बाल श्रम (PENCiL)</span><span class="en-only">Child Labour (PENCiL)</span></h4><p><span class="hi-only">बाल श्रम उन्मूलन हेतु PENCiL पोर्टल व बाल श्रम S.O.P के तहत पुनर्वास।</span><span class="en-only">Rehabilitation under the PENCiL portal and Child Labour S.O.P.</span></p><div class="scheme-actions"><a class="btn btn-primary btn-sm" href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener"><span class="hi-only">आवेदन करें</span><span class="en-only">Apply</span></a><a class="btn btn-outline btn-sm" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">अधिक जानें</span><span class="en-only">More Info</span></a></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Zone 6: Department Vision ===== -->
+    <section class="section vision">
+      <div class="container vision-inner">
+        <div class="vision-text">
+          <h3><span class="hi-only">हमारा संकल्प</span><span class="en-only">Our Vision</span></h3>
+          <div class="bar"></div>
+          <p><span class="hi-only">राजस्थान श्रम विभाग का संकल्प है कि राज्य के प्रत्येक श्रमिक को सम्मान, सुरक्षा और सामाजिक न्याय मिले। हम ऐसी प्रणाली बना रहे हैं जहाँ श्रमिक बिना किसी बिचौलिए के अपने अधिकारों और योजनाओं तक सीधे पहुँच सकें।</span><span class="en-only">The Rajasthan Labour Department is committed to ensuring dignity, security and social justice for every worker in the state. We are building a system where workers can directly access their rights and schemes without any intermediary.</span></p>
+          <p><span class="hi-only">पारदर्शिता, पहुँच और जवाबदेही — यही हमारे डिजिटल परिवर्तन के मूल स्तंभ हैं।</span><span class="en-only">Transparency, accessibility and accountability are the core pillars of our digital transformation.</span></p>
+        </div>
+        <div class="vision-card">
+          <div class="quote"><span class="hi-only">“हर श्रमिक के परिश्रम में राजस्थान का भविष्य बसता है। उनका कल्याण हमारी प्राथमिकता है।”</span><span class="en-only">“In the toil of every worker lies the future of Rajasthan. Their welfare is our priority.”</span></div>
+          <div class="by"><span class="hi-only">— श्रम विभाग, राजस्थान सरकार</span><span class="en-only">— Labour Department, Govt. of Rajasthan</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Zone 7: Data snapshot ===== -->
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <h3><span class="hi-only">डेटा झलक</span><span class="en-only">Data Snapshot</span></h3>
+          <div class="bar"></div>
+          <p><span class="hi-only">जिलेवार पंजीकरण व भुगतान का सार्वजनिक डैशबोर्ड।</span><span class="en-only">Public dashboard of district-wise registrations & payments.</span></p>
+        </div>
+        <div class="data-wrap">
+          <div class="chart-card">
+            <div class="chart-head">
+              <h4><span class="hi-only">पंजीकरण (हजारों में)</span><span class="en-only">Registrations (in '000s)</span></h4>
+              <select class="district" id="district-select" aria-label="Select region">
+                <option><span>All Rajasthan</span></option>
+                <option>Jaipur Division</option>
+                <option>Jodhpur Division</option>
+                <option>Udaipur Division</option>
+                <option>Kota Division</option>
+              </select>
+            </div>
+            <div class="bars" id="bars">
+              <div class="bar-col"><span class="bar-val">820</span><div class="bar-fill" data-h="78"></div><span class="bar-label">Jaipur</span></div>
+              <div class="bar-col"><span class="bar-val">640</span><div class="bar-fill" data-h="60"></div><span class="bar-label">Jodhpur</span></div>
+              <div class="bar-col"><span class="bar-val">710</span><div class="bar-fill" data-h="67"></div><span class="bar-label">Udaipur</span></div>
+              <div class="bar-col"><span class="bar-val">520</span><div class="bar-fill" data-h="49"></div><span class="bar-label">Kota</span></div>
+              <div class="bar-col"><span class="bar-val">880</span><div class="bar-fill" data-h="84"></div><span class="bar-label">Ajmer</span></div>
+              <div class="bar-col"><span class="bar-val">470</span><div class="bar-fill" data-h="44"></div><span class="bar-label">Bikaner</span></div>
+            </div>
+            <p style="font-size:.75rem;color:#6b6b6b;margin-top:12px;"><span class="hi-only">* प्रतिनिधि डेटा — लाइव LDMS जिलेवार फ़ीड से एकीकरण हेतु।</span><span class="en-only">* Representative data — to be wired to the live LDMS district-wise feed.</span></p>
+          </div>
+          <div class="data-side">
+            <h4><span class="hi-only">मुख्य संकेतक</span><span class="en-only">Key Indicators</span></h4>
+            <div class="kpi"><div class="v">₹121.14 Cr</div><div class="l"><span class="hi-only">LDMS पर कुल ऑनलाइन भुगतान</span><span class="en-only">Total Online Payment (LDMS)</span></div></div>
+            <div class="kpi"><div class="v">6,923</div><div class="l"><span class="hi-only">लाइसेंस/प्रमाणपत्र ऑनलाइन स्वीकृत</span><span class="en-only">Online Licence/Certificate Approvals</span></div></div>
+            <div class="kpi"><div class="v">1,39,487</div><div class="l"><span class="hi-only">प्राप्त ग्राहक ई-मेल</span><span class="en-only">Customer e-Mails Received</span></div></div>
+            <a class="btn btn-outline btn-sm" href="https://labour.rajasthan.gov.in/Dispute.aspx" target="_blank" rel="noopener" style="margin-top:14px;">⬇ <span class="hi-only">डेटा डाउनलोड (CSV)</span><span class="en-only">Download Data (CSV)</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Zone 8: Media Gallery ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h3><span class="hi-only">मीडिया गैलरी</span><span class="en-only">Media Gallery</span></h3>
+          <div class="bar"></div>
+        </div>
+        <div class="gallery-grid">
+          <div class="gtile" style="background-image:url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=600&q=70')"><span class="cap"><span class="hi-only">निर्माण स्थल पंजीकरण शिविर</span><span class="en-only">Worksite Registration Camp</span></span></div>
+          <div class="gtile" style="background-image:url('https://images.unsplash.com/photo-1591comparable?auto=format&fit=crop&w=600&q=70')"><span class="cap"><span class="hi-only">छात्रवृत्ति वितरण समारोह</span><span class="en-only">Scholarship Distribution</span></span></div>
+          <div class="gtile video" style="background-image:url('https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=600&q=70')"><span class="cap"><span class="hi-only">BOCW पंजीकरण गाइड</span><span class="en-only">BOCW Registration Guide</span></span></div>
+          <div class="gtile video" style="background-image:url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=70')"><span class="cap"><span class="hi-only">योजना व्याख्या वीडियो</span><span class="en-only">Scheme Explainer Video</span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Zone 9: Linked portals ===== -->
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <h3><span class="hi-only">संबंधित पोर्टल</span><span class="en-only">Linked Portals</span></h3>
+          <div class="bar"></div>
+        </div>
+        <div class="portals">
+          <a class="portal-card" href="https://swcs.rajasthan.gov.in"><span class="ic">🪟</span>Single Window<div class="sub">swcs.rajasthan.gov.in</div></a>
+          <a class="portal-card" href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener"><span class="ic">🏢</span>LDMS<div class="sub">LabourSoft</div></a>
+          <a class="portal-card" href="https://rajfab.nic.in"><span class="ic">🏭</span>RajFAB<div class="sub"><span class="hi-only">कारखाना व बॉयलर</span><span class="en-only">Factory & Boiler</span></div></a>
+          <a class="portal-card" href="https://labour.gov.in"><span class="ic">🇮🇳</span>MoLE<div class="sub"><span class="hi-only">श्रम मंत्रालय</span><span class="en-only">Ministry of Labour</span></div></a>
+          <a class="portal-card" href="https://sampark.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="ic">📨</span><span class="hi-only">राजस्थान संपर्क</span><span class="en-only">Raj. Sampark</span><div class="sub"><span class="hi-only">शिकायत पोर्टल</span><span class="en-only">Grievance Portal</span></div></a>
+          <a class="portal-card" href="https://rajasthan.gov.in/" target="_blank" rel="noopener"><span class="ic">💼</span><span class="hi-only">रोजगार विभाग</span><span class="en-only">Employment Dept</span><div class="sub">Rajasthan</div></a>
+          <a class="portal-card" href="https://rajasthan.gov.in/" target="_blank" rel="noopener"><span class="ic">🎓</span>RSLDC<div class="sub"><span class="hi-only">कौशल / प्रशिक्षण</span><span class="en-only">Skill / Training</span></div></a>
+          <a class="portal-card" href="https://shramsuvidha.gov.in/" target="_blank" rel="noopener"><span class="ic">📋</span>Shram Suvidha<div class="sub"><span class="hi-only">केंद्रीय पोर्टल</span><span class="en-only">Central Portal</span></div></a>
+          <a class="portal-card" href="https://pencil.gov.in/" target="_blank" rel="noopener"><span class="ic">🧒</span>PENCiL<div class="sub"><span class="hi-only">बाल श्रम</span><span class="en-only">Child Labour</span></div></a>
+          <a class="portal-card" href="https://nrega.dord.gov.in"><span class="ic">🌾</span>NREGA<div class="sub">MGNREGA</div></a>
+          <a class="portal-card" href="http://emitra.rajasthan.gov.in/content/emitra/en/Kiosks/Kiosklocator.html" target="_blank" rel="noopener"><span class="ic">📍</span>eMitra<div class="sub"><span class="hi-only">कियोस्क लोकेटर</span><span class="en-only">Kiosk Locator</span></div></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Helpline strip ===== -->
+  <div class="helpline">📞 <span class="hi-only">निर्माण श्रमिक सेवा:</span><span class="en-only">Construction Workers Support:</span> 0141-2222961 / 0141-2222861 / 0141-2220334 &nbsp; | &nbsp; <span class="hi-only">LDMS हेल्प डेस्क:</span><span class="en-only">LDMS Help Desk:</span> 0141-2450793</div>
+
+  <!-- ===== Zone 10: Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <div class="logo-row"><div class="emblem">रा</div><div><strong style="color:#fff"><span class="hi-only">राजस्थान श्रम विभाग</span><span class="en-only">Rajasthan Labour Dept.</span></strong></div></div>
+          <p><span class="hi-only">श्रम भवन, शांति नगर, खातीपुरा रोड, हसनपुरा, जयपुर — 302006</span><span class="en-only">Shram Bhawan, Shanti Nagar, Khatipura Road, Hasanpura, Jaipur — 302006</span></p>
+          <div class="social" aria-label="Social media">
+            <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener" title="Facebook">f</a>
+            <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener" title="X / Twitter">𝕏</a>
+            <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener" title="YouTube">▶</a>
+            <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener" title="Instagram">◎</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4><span class="hi-only">त्वरित लिंक</span><span class="en-only">Quick Links</span></h4>
+          <a href="https://labour.rajasthan.gov.in/ActsAndRules.aspx" target="_blank" rel="noopener"><span class="hi-only">अधिनियम व नियम</span><span class="en-only">Acts & Rules</span></a>
+          <a href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener"><span class="hi-only">BOCW अधिनियम के तहत पंजीकरण</span><span class="en-only">Register under BOCW Act</span></a>
+          <a href="https://labour.rajasthan.gov.in/DownloadForms.aspx" target="_blank" rel="noopener"><span class="hi-only">डाउनलोड व फॉर्म</span><span class="en-only">Downloads & Forms</span></a>
+          <a href="https://labour.rajasthan.gov.in/OfficeOrder.aspx?OrderTypeID=jXAnsxciwW0=" target="_blank" rel="noopener"><span class="hi-only">निविदा</span><span class="en-only">Tender</span></a>
+          <a href="https://labour.rajasthan.gov.in/FAQFiles.aspx" target="_blank" rel="noopener">FAQ</a>
+          <a href="https://labour.rajasthan.gov.in/RTI.aspx" target="_blank" rel="noopener">RTI</a>
+        </div>
+        <div class="footer-col">
+          <h4><span class="hi-only">संपर्क व हेल्पलाइन</span><span class="en-only">Contact & Helpline</span></h4>
+          <p><span class="hi-only">श्रम आयुक्त:</span><span class="en-only">Labour Commissioner:</span> 0141-2450781</p>
+          <p><span class="hi-only">निर्माण श्रमिक:</span><span class="en-only">Construction Workers:</span> 0141-2222961</p>
+          <p>📞 LDMS Help Desk: 0141-2450793</p>
+          <p>✉️ labour.support@rajasthan.gov.in</p>
+          <p>✉️ lab-comm-rj@nic.in</p>
+        </div>
+        <div class="footer-col">
+          <h4><span class="hi-only">मोबाइल ऐप</span><span class="en-only">Mobile App</span></h4>
+          <div class="app-badges">
+            <a class="app-badge" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="ic">▶</span><div><div class="sm">GET IT ON</div><div class="bg">Google Play</div></div></a>
+            <a class="app-badge" href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="ic"></span><div><div class="sm">Download on the</div><div class="bg">App Store</div></div></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-policy">
+          <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">साइटमैप</span><span class="en-only">Sitemap</span></a>
+          <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">सुगम्यता विवरण</span><span class="en-only">Accessibility Statement</span></a>
+          <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">स्क्रीन रीडर एक्सेस</span><span class="en-only">Screen Reader Access</span></a>
+          <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">सहायता</span><span class="en-only">Help</span></a>
+          <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">प्रतिक्रिया</span><span class="en-only">Feedback</span></a>
+          <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">गोपनीयता नीति</span><span class="en-only">Privacy Policy</span></a>
+          <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">कॉपीराइट नीति</span><span class="en-only">Copyright Policy</span></a>
+          <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">हाइपरलिंकिंग नीति</span><span class="en-only">Hyperlinking Policy</span></a>
+          <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">नियम व शर्तें</span><span class="en-only">Terms and Conditions</span></a>
+          <a href="https://labour.rajasthan.gov.in/" target="_blank" rel="noopener"><span class="hi-only">अस्वीकरण</span><span class="en-only">Disclaimer</span></a>
+        </div>
+        <div style="margin-top:12px;">
+          <span class="hi-only">© 2026 श्रम विभाग। सर्वाधिकार सुरक्षित। नोडल अधिकारी: श्री आसिफ शेख (अतिरिक्त श्रम आयुक्त, IR)। अंतिम अद्यतन: 19/06/2026।</span>
+          <span class="en-only">© 2026 Department of Labour. All Rights Reserved. Website OIC: Sh. Aasif Sheikh (Additional Labour Commissioner, IR). Last updated: 19/06/2026.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Floating Quick Services widget (5.2) ===== -->
+  <div class="float-widget" role="navigation" aria-label="Quick actions / त्वरित कार्य">
+    <a href="#track" aria-label="Track Application / आवेदन ट्रैक करें"><span aria-hidden="true">Track Application</span>🔎</a>
+    <a href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener" aria-label="Pay Fees / शुल्क भुगतान"><span aria-hidden="true">Pay Fees</span>💳</a>
+    <a href="https://sampark.rajasthan.gov.in/" target="_blank" rel="noopener" aria-label="File Grievance / शिकायत दर्ज करें"><span aria-hidden="true">File Grievance</span>📣</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
